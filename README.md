@@ -2,7 +2,7 @@
 
 ![HACS](https://img.shields.io/badge/HACS-Custom-orange.svg)
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2026.5%2B-blue.svg)
-![Version](https://img.shields.io/badge/Version-0.4.2-green.svg)
+![Version](https://img.shields.io/badge/Version-0.4.5-green.svg)
 
 Eine benutzerdefinierte Home Assistant Integration, mit der du beliebige interne HA-Seiten als eigene Einträge in der Seitenleiste anlegen kannst. Kein Editieren von YAML-Dateien nötig, alles läuft über die HA-Oberfläche.
 
@@ -12,7 +12,8 @@ Eine benutzerdefinierte Home Assistant Integration, mit der du beliebige interne
 
 ## Funktionen
 
-- Entwicklerwerkzeuge-Unterseiten direkt in die Seitenleiste legen (Zustände, Dienste, Template, Ereignisse, YAML, Statistiken)
+- Entwicklerwerkzeuge-Unterseiten direkt in die Seitenleiste legen (Zustände, Dienste, Template, Ereignisse, YAML, Statistiken, Aktionsverlauf, Assist)
+- Den Marketplace als Seitenleisten-Eintrag hinzufügen
 - Beliebige interne Home Assistant URLs als Seitenleisten-Eintrag hinzufügen
 - Titel und Icon frei wählbar
 - Einträge optional auf Administratoren beschränken
@@ -47,7 +48,7 @@ Klicke auf den Button oben und folge den Anweisungen in Home Assistant.
 
 1. In Home Assistant zu "Einstellungen" > "Geräte und Dienste" navigieren
 2. Auf "Integration hinzufügen" klicken und nach "HA Sidebar Manager" suchen
-3. Eintragstyp auswählen: Entwicklerwerkzeuge oder Benutzerdefiniert
+3. Eintragstyp auswählen: Entwicklerwerkzeuge, Marketplace oder Benutzerdefiniert
 4. Titel, Icon und Ziel-URL festlegen
 5. Speichern
 
@@ -62,6 +63,14 @@ Jeder Eintrag wird sofort in der Seitenleiste sichtbar. Zum Bearbeiten einfach a
 - Getestet mit Home Assistant 2026.5 und 2026.6
 - Die Übersetzungen der Auswahlfelder im Konfigurationsdialog basieren auf der Arbeit von [DemonIOI/ha-sidebar-manager](https://github.com/DemonIOI/ha-sidebar-manager). Danke für die Vorlage.
 
+## Abgrenzung zum Frontend-Plugin
+
+Dieses Repository ist eine Home-Assistant-Integration (`custom_components/hasidebarmanager`) und wird über Einstellungen > Geräte und Dienste eingerichtet. Das gleichnamige Frontend-Plugin [rockbaer2007/ha-sidebar-manager](https://github.com/rockbaer2007/ha-sidebar-manager) ist ein eigenständiges Projekt der HACS-Kategorie Dashboard/Plugin, das die bestehende Seitenleiste per Frontend-Modul anpasst. Es gehört nicht zu dieser Integration und wird für deren Betrieb nicht benötigt.
+
+## Support
+
+Probleme bitte über [GitHub Issues](https://github.com/arnaudfeld/ha-sidebar-manager/issues) melden. Bitte Home-Assistant-Version, Version der Integration und die relevanten Logzeilen angeben.
+
 ---
 
 ## Lizenz
@@ -75,7 +84,7 @@ MIT License. Siehe [LICENSE](LICENSE) für Details.
 
 ![HACS](https://img.shields.io/badge/HACS-Custom-orange.svg)
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2026.5%2B-blue.svg)
-![Version](https://img.shields.io/badge/Version-0.4.2-green.svg)
+![Version](https://img.shields.io/badge/Version-0.4.5-green.svg)
 
 A custom Home Assistant integration that lets you add any internal HA page as its own entry in the sidebar. No YAML editing required, everything is configured through the HA interface.
 
@@ -85,7 +94,8 @@ A custom Home Assistant integration that lets you add any internal HA page as it
 
 ## Features
 
-- Add Developer Tools subpages directly to the sidebar (States, Services, Template, Events, YAML, Statistics)
+- Add Developer Tools subpages directly to the sidebar (States, Services, Template, Events, YAML, Statistics, Action history, Assist)
+- Add the Marketplace as a sidebar entry
 - Add any internal Home Assistant URL as a sidebar entry
 - Freely choose title and icon
 - Optionally restrict entries to administrators only
@@ -120,7 +130,7 @@ Click the button above and follow the instructions in Home Assistant.
 
 1. In Home Assistant go to "Settings" > "Devices and Services"
 2. Click "Add Integration" and search for "HA Sidebar Manager"
-3. Select entry type: Developer Tools or Custom
+3. Select entry type: Developer Tools, Marketplace or Custom
 4. Set title, icon and target URL
 5. Save
 
@@ -134,6 +144,14 @@ Each entry will appear in the sidebar immediately. To edit, click "Configure" on
 - External URLs are not supported
 - Tested with Home Assistant 2026.5 and 2026.6
 - The config flow selector translations are based on the work of [DemonIOI/ha-sidebar-manager](https://github.com/DemonIOI/ha-sidebar-manager). Thanks for the groundwork.
+
+## Relation to the frontend plugin
+
+This repository is a Home Assistant integration (`custom_components/hasidebarmanager`) configured through Settings > Devices & Services. The same-named frontend plugin [rockbaer2007/ha-sidebar-manager](https://github.com/rockbaer2007/ha-sidebar-manager) is a separate project in the HACS Dashboard/Plugin category that modifies the existing sidebar through a frontend module. It is not part of this integration and is not required to use it.
+
+## Support
+
+Report problems through [GitHub Issues](https://github.com/arnaudfeld/ha-sidebar-manager/issues). Include your Home Assistant version, the integration version and the relevant log lines.
 
 ---
 
